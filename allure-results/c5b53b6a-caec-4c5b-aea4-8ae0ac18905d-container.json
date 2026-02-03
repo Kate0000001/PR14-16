@@ -1,0 +1,1 @@
+{"uuid":"c5b53b6a-caec-4c5b-aea4-8ae0ac18905d","name":"tests.FramesTest.setUpTest","children":["c639a18b-5a8a-44ce-b8d6-cbbdb14f8851"],"description":"","befores":[{"name":"setUpTest","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1769089390864,"stop":1769089391566}],"afters":[],"start":1769089390864,"stop":1769089391566}

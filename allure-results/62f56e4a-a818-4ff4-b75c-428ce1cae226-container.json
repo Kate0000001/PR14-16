@@ -1,0 +1,1 @@
+{"uuid":"62f56e4a-a818-4ff4-b75c-428ce1cae226","name":"tests.TextBoxTest.setUpTest","children":["5d18695d-7ae6-42a1-8c15-09d96f2bc105"],"description":"","befores":[{"name":"setUpTest","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1769265326935,"stop":1769265327699}],"afters":[],"start":1769265326935,"stop":1769265327699}
